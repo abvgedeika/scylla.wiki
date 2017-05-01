@@ -1,16 +1,10 @@
 [Job Link](http://jenkins.cloudius-systems.com/job/scylla-ami-perf-regression-gce/)
 
-- [X] USE_LATEST_AMI_MASTER
-	
-***
-Base version will use the latest AMI of master (can be changed between different runs)
+- [X] USE_LATEST_AMI_MASTER  
+Base version will use the latest AMI of master (can be changed between different runs)  
 OR	
-- <input type="text" id="name" name="name"/>  
-BASE_AMI	
-	
-		
-	AMI id of the base version to install
-
+- <input type="text" id="name" name="name"/> BASE_AMI  		
+	AMI id of the base version to install  
 OR	
  	BASE_AMI_VERSION	
 		
